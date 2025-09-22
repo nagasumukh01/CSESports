@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://nagasumukh01.github.io/CSESports/",
+  "homepage": "https://nagasumukh01.github.io/CSESports",
   "scripts": {
     "start": "vite",
     "dev": "vite",
